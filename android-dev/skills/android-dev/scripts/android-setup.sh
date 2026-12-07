@@ -7,7 +7,7 @@
 #   bash android-setup.sh container base java any steps, in the order given
 #
 # It shares the 'ubuntu' container (and Java 21 and Node.js) with REA, so nothing is installed twice.
-# Source: antigem_plugins/android-dev/skills/android-dev/scripts/ (AntiGem downloads it into $PREFIX/share/antigem-android/).
+# Source: serajuddinkhan322-hue/syz-plugins/android-dev/skills/android-dev/scripts/ (AntiGem downloads it into $PREFIX/share/antigem-android/).
 set -uo pipefail
 
 say() { printf '==> %s\n' "$*"; }

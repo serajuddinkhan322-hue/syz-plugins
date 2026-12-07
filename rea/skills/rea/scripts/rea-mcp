@@ -15,7 +15,7 @@
 #   REA_MCP_OUTPUT_SCHEMA_PROFILE    "off" (default here) or "full". Output schemas are about 90% of REA's tool
 #                                    list (1.2 MB for 61 tools), so they are off unless asked for.
 #
-# Installed by rea-setup.sh (step "launcher") from antigem_plugins/rea/skills/rea/scripts/.
+# Installed by rea-setup.sh (step "launcher") from serajuddinkhan322-hue/syz-plugins/rea/skills/rea/scripts/.
 P=/data/data/com.termux/files/usr
 H=/data/data/com.termux/files/home
 export PREFIX="$P" PATH="$P/bin:$PATH" TMPDIR="${TMPDIR:-$P/tmp}"

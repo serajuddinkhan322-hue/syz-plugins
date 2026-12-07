@@ -16,7 +16,7 @@
 //                                     it changes things, and the bytes its definition adds to the context) as JSON
 //   node rea-filter.mjs --doctor      run `rea doctor`
 //
-// Source: antigem_plugins/rea/skills/rea/scripts/. AntiGem's Settings → REA downloads this folder into
+// Source: serajuddinkhan322-hue/syz-plugins/rea/skills/rea/scripts/. AntiGem's Settings → REA downloads this folder into
 // $PREFIX/share/antigem-rea/; the REA skill plugin carries the same files.
 import { spawn } from "node:child_process";
 import { readFileSync } from "node:fs";

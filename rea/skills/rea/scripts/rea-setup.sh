@@ -6,7 +6,7 @@
 #   bash rea-setup.sh android              everything needed to analyze APKs (recommended)
 #   bash rea-setup.sh container base java  any steps, in the order given
 #
-# Source: antigem_plugins/rea/skills/rea/scripts/ (AntiGem downloads this folder into $PREFIX/share/antigem-rea/).
+# Source: serajuddinkhan322-hue/syz-plugins/rea/skills/rea/scripts/ (AntiGem downloads this folder into $PREFIX/share/antigem-rea/).
 set -uo pipefail
 
 say() { printf '==> %s\n' "$*"; }

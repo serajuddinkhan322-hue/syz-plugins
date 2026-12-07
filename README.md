@@ -1,6 +1,6 @@
 # AntiGem plugins
 
-Plugins for [AntiGem](https://github.com/Santoshkurmi/antigem). AntiGem adds this repository to
+Plugins for [AntiGem](https://github.com/serajuddinkhan322-hue/My-SYZ-0.1). AntiGem adds this repository to
 **Settings → Custom AntiGem Plugins → Repositories** by default (once; add `serajuddinkhan322-hue/syz-plugins` again
 there if you removed it). Install a plugin from the list; updates show up there when a plugin's version goes up.
 
