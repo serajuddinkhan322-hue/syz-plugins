@@ -173,7 +173,7 @@ echo \"node \$($T/node/bin/node -v), npm \$($T/node/bin/npm -v)\"
 # A newer Node has its own global packages: bring REA along
 if [ -n \"\$prev\" ] && [ -d \"\$prev/lib/node_modules/rea-agents\" ] && [ ! -d $T/node/lib/node_modules/rea-agents ]; then
     echo 'Reinstalling REA for the new Node…'
-    npm install -g rea-agents@latest --no-fund --no-audit
+    npm install -g rea-agents@6.9.0 --no-fund --no-audit
 fi
 " || die "Node.js install failed"
     ok "Node.js installed"
@@ -182,7 +182,7 @@ fi
 step_rea() {
     need_in $T/node/bin/node node
     say "Installing REA (npm rea-agents)…"
-    inside "npm install -g rea-agents@latest --no-fund --no-audit && echo \"REA \$(rea --version)\"" || die "npm could not install rea-agents"
+    inside "npm install -g rea-agents@6.9.0 --no-fund --no-audit && echo \"REA \$(rea --version)\"" || die "npm could not install rea-agents"
     ok "REA installed"
     [ -x "$BIN/rea-mcp" ] && { (step_tools) || say "Could not refresh the tool list now; Settings → REA → Refresh tool list retries."; }
     return 0
