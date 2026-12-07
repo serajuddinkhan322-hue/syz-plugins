@@ -5,7 +5,7 @@ description: Analyze Android apps (APK, installed apps, Flutter, React Native, U
 
 # Reverse engineering with REA
 
-REA (Reverse Engineer Anything, github.com/morluto/rea) is an MCP server with static analysis tools: JADX for
+REA (Reverse Engineer Anything, github.com/serajuddinkhan322-hue/rea-v6.9.0-clean) is an MCP server with static analysis tools: JADX for
 Java/Kotlin, apktool for resources, Flutter/Dart snapshot facts, objdump and rizin for native code, adb for the
 phone. In AntiGem it runs in a proot-distro Ubuntu container of the terminal, or, when the phone runs AntiGem's
 Ubuntu chroot (rooted phones; you are then in a normal Ubuntu without `$PREFIX`), right in that chroot. Either way

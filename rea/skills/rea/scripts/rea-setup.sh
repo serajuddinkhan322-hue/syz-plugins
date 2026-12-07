@@ -1,5 +1,5 @@
 #!/data/data/com.termux/files/usr/bin/bash
-# AntiGem · REA (Reverse Engineer Anything, github.com/morluto/rea) setup for Termux + proot-distro Ubuntu.
+# AntiGem · REA (Reverse Engineer Anything, github.com/serajuddinkhan322-hue/rea-v6.9.0-clean) setup for Termux + proot-distro Ubuntu.
 # AntiGem's Settings → REA runs these steps; you (or an agent) can run them in the terminal too.
 #
 #   bash rea-setup.sh help                 list the steps
